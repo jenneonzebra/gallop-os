@@ -3,6 +3,38 @@
   "framework": null,
   "cleanUrls": true,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/pricing",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/pricing/(.*)",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/terms",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/terms/(.*)",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/privacy",
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/privacy/(.*)",
+      "destination": "/",
+      "statusCode": 307
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

@@ -1693,6 +1693,132 @@ ol {
   color: var(--cyan-electric);
 }
 
+/* Coming Soon Stealth-Launch Layout
+   ========================================================================== */
+.coming-soon-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.coming-soon-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding-block: 72px;
+  background-image:
+    radial-gradient(60% 50% at 50% 8%, rgba(255, 20, 147, 0.16) 0%, rgba(22, 24, 29, 0) 70%),
+    radial-gradient(48% 45% at 84% 78%, rgba(77, 166, 255, 0.14) 0%, rgba(22, 24, 29, 0) 68%),
+    radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px;
+}
+
+.coming-soon-card {
+  position: relative;
+  max-width: 860px;
+  margin-inline: auto;
+  padding: 56px 48px;
+  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(31, 34, 42, 0.94) 0%, rgba(22, 24, 29, 0.96) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 32px 90px -28px rgba(0, 0, 0, 0.8);
+  text-align: center;
+  overflow: hidden;
+}
+
+.coming-soon-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gradient-brand-horiz);
+}
+
+.coming-soon-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 24px;
+}
+
+.coming-soon-title {
+  margin-top: 20px;
+  font-size: clamp(2.15rem, 5vw, 3.65rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.coming-soon-copy {
+  max-width: 650px;
+  margin: 20px auto 0;
+  font-size: clamp(1rem, 1.45vw, 1.14rem);
+  color: var(--text-body);
+  line-height: 1.68;
+}
+
+.coming-soon-copy strong {
+  color: var(--text-white);
+  font-weight: 600;
+}
+
+.coming-soon-pillars {
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.coming-soon-actions {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.coming-soon-trust {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 24px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+.coming-soon-trust span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.coming-soon-trust strong {
+  color: var(--cyan-electric);
+}
+
+.nav-inner--minimal {
+  grid-template-columns: 1fr auto;
+}
+
+@media (max-width: 640px) {
+  .coming-soon-main {
+    padding-block: 44px;
+  }
+
+  .coming-soon-card {
+    padding: 36px 22px;
+  }
+}
+
 /* Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1024px) {

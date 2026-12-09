@@ -1,38 +1,10 @@
 # Gallop OS™
 
-> Gallop OS™ is an all-in-one AI Marketing Operating System built for UK startup founders, in-house marketers, and SMEs. It unites a private Brand Vault, anti-slop copy engine, Paid Ad Lab, art-directed Creative Studio, 9:16 Video Studio, AI Search Radar (AEO), and native 6-platform auto-publishing inside a 100% isolated Brand Workspace.
+> Gallop OS™ is launching soon. It is an all-in-one AI Marketing Operating System built for UK startup founders, in-house marketers, and SMEs—uniting a private Brand Vault, anti-slop copy engine, Paid Ad Lab, art-directed Creative & 9:16 Video Studios, AI Search Radar (AEO), and 6-platform auto-publishing inside a 100% isolated Brand Workspace.
 
 Gallop OS™ is a trademark of Neon Zebra Marketing (https://neonzebramarketing.com).
 
-## Core Pages
+## Status
 
-- [Product Overview](https://gallopos.com/): Flagship overview of Gallop OS™, live module preview, commercial comparison, and feature breakdown.
-- [Pricing & FAQ](https://gallopos.com/pricing/): Transparent UK GBP monthly plans, usage caps, top-up packs, 7-day free trial rules, and answers to common buyer questions.
-- [Terms of Service](https://gallopos.com/terms/): B2B SaaS terms, trial caps, usage policies, content ownership, and England & Wales governing law.
-- [Privacy Policy](https://gallopos.com/privacy/): Isolated Brand Workspace guarantees, zero public AI training commitment, and UK GDPR compliance.
-
-## What's Inside Gallop OS™
-
-1. **Private Brand Vault & Strategy Brain**: URL extraction locks in tone of voice, visual DNA, logos, and colour palette. Upload product documents into your Knowledge Bank so AI turns verified facts into Problem -> Solution angles without inventing stats. Includes Competitor Battlecards and Voice-of-Customer (VoC) review mining.
-2. **Anti-Slop Copy, GTM Launches & Paid Ad Lab**: Two-stage Copywriter -> Brutal Creative Director editorial loop strips robotic clichés in British English. Generates 7–21 day calendars, 4-phase GTM launch playbooks, 600–900 word SEO/AEO blogs, and 5-variant (A–E) paid ad matrices for Meta, TikTok, LinkedIn, and Google Ads with creative fatigue alerts.
-3. **Creative Studio & 9:16 Video Studio**: 6 purposeful design archetypes (Highlighter Photos, Editorial Type, Receipts & Definitions, Stat Heroes, Product Mockups, Mascots) with an interactive canvas editor and AI layer lifting. Video Studio converts scripts, screen recordings, B-roll, and 5-star reviews into British-voiced 9:16 Reels, TikToks, and Shorts across 6 formats.
-4. **AI Search Radar (AEO) & Brand Sentiment**: Tests UK buyer prompts across ChatGPT, Perplexity, and Google AI Overviews with a Citation Hit-List of exact directories, press, and Reddit threads to win. Tracks 0–100 Brand Sentiment across Google Reviews, Trustpilot, Reddit, and news.
-5. **1-Click Pin-Drop Approvals, Auto-Publishing & No-BS Briefs**: Figma-style feedback pins, Approve & Lock controls, native publishing to LinkedIn, Instagram, Facebook, YouTube, TikTok, and Google Business Profile, and No-BS Executive Briefs uniting Social, GA4, GSC, and AEO into 3 clickable 14-day pivots.
-
-## Pricing & 7-Day Free Trial (GBP)
-
-- **7-Day Free Trial**: Payment card required upfront; capped at 10 posts, 5 static creatives, and 1 9:16 Video Reel during the trial; cancel in 1 click before day 7 and pay £0.
-- **Starter (£89/month)**: Best for solo founders & local businesses (1 post/day + 1 Reel/wk). Includes 35 AI Copy Runs, 25 Static Creatives, 4 9:16 Video Reels, and 4 Weekly Sentiment Sweeps.
-- **Growth (£179/month — Most Popular)**: Best for active startups & brands (2+ posts/day & 3–5 Reels/wk). Includes 90 AI Copy Runs, 65 Static Creatives, 18 9:16 Video Reels, 8 AEO Radar & Sentiment Audits, plus PMM Strategy Suite, Paid Ad Variant Lab, AI Search Radar (AEO), and No-BS Executive Briefs.
-- **Scale / Agency (£349/month)**: Best for high-volume brands & multi-brand teams (3+ posts/day & daily video). Includes 200 AI Copy Runs, 150 Static Creatives, 35 9:16 Video Reels, 16 AEO Radar & Sentiment Audits, up to 3 Brand Workspaces, priority rendering, and custom export templates.
-- **Optional Top-Up Packs**: +10 Video Reels (£29/mo) and +50 Static Creatives (£19/mo).
-
-## Data Isolation & Control
-
-- 100% Isolated Brand Workspace: Customer documents and analytics never train public AI models.
-- Zero AI Slop Guaranteed: British English and banned-cliché filters baked in.
-- Human-in-the-Loop Control: Nothing publishes until explicitly approved.
-
-## Done-For-You Option
-
-- Want a senior marketing team to run Gallop OS™ on your behalf? Explore Done-For-You retainers at Neon Zebra Marketing: https://neonzebramarketing.com/pricing/
+- Public SaaS launch: Coming soon.
+- Early access & Done-For-You enquiries: https://neonzebramarketing.com
