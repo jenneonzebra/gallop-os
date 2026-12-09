@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none" role="img" aria-label="Gallop OS™">
+  <defs>
+    <linearGradient id="crestUpper" x1="18%" y1="88%" x2="88%" y2="18%">
+      <stop offset="0%" stop-color="#7B4DFF"/>
+      <stop offset="40%" stop-color="#D926A9"/>
+      <stop offset="80%" stop-color="#FF1493"/>
+      <stop offset="100%" stop-color="#FF2AA1"/>
+    </linearGradient>
+    <linearGradient id="crestMidFacet" x1="12%" y1="90%" x2="88%" y2="26%">
+      <stop offset="0%" stop-color="#7B4DFF"/>
+      <stop offset="45%" stop-color="#4DA6FF"/>
+      <stop offset="100%" stop-color="#3898FF"/>
+    </linearGradient>
+    <linearGradient id="crestLower" x1="18%" y1="92%" x2="90%" y2="22%">
+      <stop offset="0%" stop-color="#4DA6FF"/>
+      <stop offset="48%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#5CE1E6"/>
+    </linearGradient>
+    <linearGradient id="crestLowerFold" x1="20%" y1="90%" x2="80%" y2="35%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#4DA6FF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-14.5, -15) scale(1.25)">
+    <!-- Upper Stride Wing (Blade 1 + Blade 2 unified spearhead with zebra-stride notch) -->
+    <path d="M23 60C36.5 39 61.5 29.5 96 30L79 46.5C58 54 38.5 68.5 21 90C33.5 62.5 50.5 46.5 73 37C52.5 39 36 47.5 23 60Z" fill="url(#crestUpper)"/>
+    <!-- Dimensional Under-Fold on Blade 1 -->
+    <path d="M23 60C37.5 44.5 55 36.5 77.5 35.5L73 37C52.5 39 36 47.5 23 60Z" fill="#9D249B" fill-opacity="0.58"/>
+    <!-- Hyper-Blue Lower Facet on Blade 2 -->
+    <path d="M21 90C37.5 66.5 56.5 50 86.5 39.5L79 46.5C58 54 38.5 68.5 21 90Z" fill="url(#crestMidFacet)"/>
+    <!-- Lower Stride Crescent (Blade 3 — Neon Cyan to Hyper Blue) -->
+    <path d="M39 91C50 67.5 67 51 93 44C84.5 56.5 80 81.5 52 90C65 81 71 71 73 61C60 66.5 48 77 39 91Z" fill="url(#crestLower)"/>
+    <!-- Dimensional Inner Ribbon Fold on Blade 3 -->
+    <path d="M39 91C49 72 62 60.5 79 54C77 67 69 81.5 52 90C65 81 71 71 73 61C60 66.5 48 77 39 91Z" fill="url(#crestLowerFold)" fill-opacity="0.78"/>
+  </g>
+</svg>

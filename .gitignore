@@ -1,0 +1,14 @@
+# macOS & OS clutter
+.DS_Store
+Thumbs.db
+
+# Vercel local state
+.vercel
+
+# Local reference artwork (production SVGs live in assets/brand/)
+brand-refs/
+
+# Editor & temp files
+*.swp
+*.swo
+*.log
