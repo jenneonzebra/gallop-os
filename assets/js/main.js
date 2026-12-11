@@ -1,10 +1,12 @@
 /* ==========================================================================
-   Gallop OS™ — Interactive Engine Switcher, Mobile Menu & Video Controls
+   Gallop OS™ — Interactive Tabs, Audience Toggle, Mobile Menu & Video Controls
    Zero-dependency vanilla ES6+
    ========================================================================== */
 
 (function () {
   'use strict';
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* 1. Mobile Navigation Drawer
      ======================================================================== */
@@ -35,12 +37,16 @@
     });
   }
 
-  /* 2. Hero Live Engine 4-Tab UI Switcher (ARIA Tabs + Keyboard Support)
+  /* 2. Accessible ARIA Tablists
+     Supports:
+     - [data-engine-tabs]    (Hero 4-tab Live Engine Preview)
+     - [data-os-tabs]        (6-Pillar Feature Explorer)
+     - [data-audience-tabs]  (For Founders & Teams vs. For Agencies)
      ======================================================================== */
-  const tablist = document.querySelector('[data-engine-tabs]');
-
-  if (tablist) {
+  const initTablist = (tablist) => {
     const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+    if (!tabs.length) return;
+
     const panels = tabs
       .map((tab) => document.getElementById(tab.getAttribute('aria-controls')))
       .filter(Boolean);
@@ -56,6 +62,18 @@
         const matches = panel.id === targetTab.getAttribute('aria-controls');
         panel.hidden = !matches;
         panel.classList.toggle('is-active', matches);
+
+        // Manage muted autoplay reels when switching tabs
+        const videos = panel.querySelectorAll('video');
+        videos.forEach((video) => {
+          if (matches) {
+            if (!prefersReducedMotion && video.dataset.userPaused !== 'true') {
+              video.play().catch(() => {});
+            }
+          } else if (!video.paused) {
+            video.pause();
+          }
+        });
       });
 
       if (shouldFocus) {
@@ -79,11 +97,14 @@
         }
       });
     });
-  }
+  };
+
+  document
+    .querySelectorAll('[data-engine-tabs], [data-os-tabs], [data-audience-tabs]')
+    .forEach(initTablist);
 
   /* 3. Creative Studio 9:16 Video Reel Play/Pause Toggle + Reduced Motion
      ======================================================================== */
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const reelButtons = document.querySelectorAll('[data-reel-toggle]');
 
   reelButtons.forEach((button) => {
@@ -116,8 +137,10 @@
 
     button.addEventListener('click', () => {
       if (video.paused) {
+        video.dataset.userPaused = 'false';
         video.play().catch(() => {});
       } else {
+        video.dataset.userPaused = 'true';
         video.pause();
       }
       syncButton();
