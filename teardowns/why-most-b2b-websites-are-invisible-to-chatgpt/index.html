@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Analytics 4 (G-Y6SWNHV6PP) + Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted',
+      wait_for_update: 500
+    });
+    try {
+      var savedConsent = JSON.parse(localStorage.getItem('gallop_os_cookie_consent_v1') || 'null');
+      if (savedConsent && typeof savedConsent === 'object') {
+        gtag('consent', 'update', {
+          analytics_storage: savedConsent.analytics ? 'granted' : 'denied',
+          ad_storage: savedConsent.marketing ? 'granted' : 'denied',
+          ad_user_data: savedConsent.marketing ? 'granted' : 'denied',
+          ad_personalization: savedConsent.marketing ? 'granted' : 'denied'
+        });
+      }
+    } catch (_) {}
+    gtag('js', new Date());
+    gtag('config', 'G-Y6SWNHV6PP');
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y6SWNHV6PP"></script>
+  <title>Why Most B2B Websites Are Invisible to ChatGPT (Fix)</title>
+  <meta name="description" content="Teardown of the 6 structural reasons B2B websites miss ChatGPT, Perplexity &amp; Google AI Overviews recommendations—plus a 5-step commercial AEO fix.">
+  <meta name="theme-color" content="#121419">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/gallop-os-icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/gallop-os-icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/gallop-os-icon-180.png">
+  <link rel="canonical" href="https://gallop-os.com/teardowns/why-most-b2b-websites-are-invisible-to-chatgpt/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Gallop OS™">
+  <meta property="og:title" content="Why Most B2B Websites Are Invisible to ChatGPT (Fix)">
+  <meta property="og:description" content="Teardown of the 6 structural reasons B2B websites miss ChatGPT, Perplexity &amp; Google AI Overviews recommendations—plus a 5-step commercial AEO fix.">
+  <meta property="og:url" content="https://gallop-os.com/teardowns/why-most-b2b-websites-are-invisible-to-chatgpt/">
+  <meta property="og:image" content="/assets/media/og-gallop-os.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why Most B2B Websites Are Invisible to ChatGPT (Fix)">
+  <meta name="twitter:description" content="Teardown of the 6 structural reasons B2B websites miss ChatGPT, Perplexity &amp; Google AI Overviews recommendations—plus a 5-step commercial AEO fix.">
+  <meta name="twitter:image" content="/assets/media/og-gallop-os.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+
+  <link rel="stylesheet" href="/assets/css/styles.css?v=8">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why Most B2B Websites Are Invisible to ChatGPT (And How to Fix It)",
+  "description": "Teardown of the 6 structural reasons B2B websites miss ChatGPT, Perplexity & Google AI Overviews recommendations—plus a 5-step commercial AEO fix.",
+  "inLanguage": "en-GB",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "mainEntityOfPage": "https://gallop-os.com/teardowns/why-most-b2b-websites-are-invisible-to-chatgpt/",
+  "author": {
+    "@type": "Organization",
+    "name": "Gallop OS™",
+    "url": "https://gallop-os.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Neon Zebra Marketing",
+    "url": "https://www.neonzebramarketing.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://gallop-os.com/assets/brand/gallop-os-icon-512.png"
+    }
+  }
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://gallop-os.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Teardowns",
+      "item": "https://gallop-os.com/teardowns/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Why Most B2B Websites Are Invisible to ChatGPT (And How to Fix It)",
+      "item": "https://gallop-os.com/teardowns/why-most-b2b-websites-are-invisible-to-chatgpt/"
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why does ChatGPT recommend smaller competitors over larger established B2B brands?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because AI retrieval models favour clear, structured, verifiable facts over brand prestige alone. A nimble challenger publishing transparent pricing, 50-word answer summaries, honest comparison tables, and fresh customer reviews routinely out-cites a bigger incumbent hiding behind vague brochureware."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does adding an llms.txt file immediately get my website cited by ChatGPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An llms.txt file makes your product architecture, pricing, and key URLs effortlessly readable to AI crawlers, but it works best alongside on-page 50-word answer boxes, 1:1 synced FAQPage schema, comparison hubs, and independent third-party citations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I check whether ChatGPT, Perplexity, and Google AI Overviews recommend my brand today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inside Gallop OS™ Momentum (£179/mo) and Unstoppable (£349/mo), AI Search Radar tests live UK buyer prompts across ChatGPT, Perplexity, and Google AI Overviews, tracks your 0–100 Brand Sentiment, and delivers a prioritised Citation Hit-List."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Shared Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-mark" href="/" aria-label="Gallop OS™ Home">
+        <img class="brand-mark__logo" src="/assets/brand/gallop-os-logo-horizontal.svg" width="189" height="36" alt="Gallop OS™" decoding="async">
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="/#features">Features</a>
+        <a class="nav-link" href="/pricing/">Pricing</a>
+        <div class="nav-dropdown" data-nav-dropdown>
+          <button class="nav-link nav-dropdown__trigger" type="button" aria-expanded="false" aria-controls="resources-menu" data-dropdown-trigger data-active="true">
+            <span>Resources</span>
+            <svg class="nav-dropdown__chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="nav-dropdown__menu" id="resources-menu" data-dropdown-menu>
+            <a class="nav-dropdown__item" href="/compare/">
+              <span class="nav-dropdown__title">Platform Comparisons</span>
+              <span class="nav-dropdown__desc">Gallop OS™ vs. 14 marketing tools</span>
+            </a>
+            <a class="nav-dropdown__item" href="/playbooks/">
+              <span class="nav-dropdown__title">Tactical Playbooks</span>
+              <span class="nav-dropdown__desc">GTM launches, AEO &amp; anti-slop workflows</span>
+            </a>
+            <a class="nav-dropdown__item" href="/teardowns/" aria-current="page">
+              <span class="nav-dropdown__title">Teardowns &amp; 2027 Trends</span>
+              <span class="nav-dropdown__desc">Ad reviews &amp; AI search teardowns</span>
+            </a>
+            <a class="nav-dropdown__item" href="/demos/">
+              <span class="nav-dropdown__title">Product Walkthroughs</span>
+              <span class="nav-dropdown__desc">Watch all 5 Gallop OS™ modules live</span>
+            </a>
+          </div>
+        </div>
+        <a class="nav-link" href="/pricing/#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn--sm" href="https://app.gallop-os.com/login">Log In</a>
+        <a class="btn btn-primary btn--sm" href="/contact/" data-primary-cta>Request early access, get 25% off for 12 months</a>
+      </div>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+      <nav class="mobile-menu__links" aria-label="Mobile Navigation">
+        <a href="/#features">Features</a>
+        <a href="/pricing/">Pricing</a>
+        <p class="mobile-menu__section-label">Resources</p>
+        <a class="mobile-menu__sublink" href="/compare/">Platform Comparisons</a>
+        <a class="mobile-menu__sublink" href="/playbooks/">Tactical Playbooks</a>
+        <a class="mobile-menu__sublink" href="/teardowns/" aria-current="page">Teardowns &amp; 2027 Trends</a>
+        <a class="mobile-menu__sublink" href="/demos/">Product Walkthroughs</a>
+        <a href="/pricing/#faq">FAQ</a>
+      </nav>
+      <div class="mobile-menu__actions">
+        <a class="btn btn-secondary btn--full" href="https://app.gallop-os.com/login">Log In</a>
+        <a class="btn btn-primary btn--full" href="/contact/" data-primary-cta>Request early access, get 25% off for 12 months</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hub-hero">
+      <div class="container">
+        <div class="hub-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol class="breadcrumb__list">
+            <li><a href="/">Home</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li><a href="/teardowns/">Teardowns</a></li>
+            <li class="breadcrumb__sep" aria-hidden="true">/</li>
+            <li aria-current="page">Why Most B2B Websites Are Invisible to ChatGPT (And How to Fix It)</li>
+          </ol>
+        </nav>
+          <span class="pill">AEO DIAGNOSTIC TEARDOWN</span>
+          <h1 class="hub-hero__title">Why Most B2B Websites Are Invisible to ChatGPT (And How to Fix It)</h1>
+          <p class="hub-hero__subtitle">Ask ChatGPT or Perplexity for the top three tools in your category right now. If your brand isn’t named, it is rarely a product problem—it is six predictable website and citation mistakes.</p>
+          <div class="hub-hero__meta">
+            <span>PUBLISHED: <strong>12 DECEMBER 2026</strong></span>
+            <span>•</span>
+            <span>READING TIME: <strong>8 MIN READ</strong></span>
+            <span>•</span>
+            <span>BY <strong>GALLOP OS™ TEARDOWN DESK</strong></span>
+          </div>
+
+          <aside class="aeo-box" aria-label="Quick answer summary">
+            <div class="aeo-box__header">
+              <span class="aeo-box__label">THE SHORT ANSWER</span>
+              <span class="aeo-box__tag">TL;DR</span>
+            </div>
+            <p class="aeo-box__text">Most B2B websites are invisible to ChatGPT, Perplexity, and Google AI Overviews because they hide pricing, use vague slogan copy, lack 50-word answer boxes and synced FAQPage schema, avoid head-to-head comparisons, and neglect third-party citations. Fixing those six gaps turns static brochureware into a cited AI shortlist recommendation.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="article-layout">
+          <article class="article-prose">
+          <h2 id="the-blindspot">The New B2B Pipeline Blindspot</h2>
+          <p>
+            Most B2B founders still check Google Analytics and assume traffic dips are caused by algorithm updates or seasonal slowdowns. Meanwhile, buyers have quietly moved the top of their shortlist research into <strong>ChatGPT, Perplexity, and Google AI Overviews</strong>.
+          </p>
+          <p>
+            When a UK marketing director asks an AI engine to compare four platforms under £200/month, the model does not read your glossy hero animation or guess what your vague tagline means. It retrieves clear, structured, corroborated facts—and skips any site that forces it to work too hard.
+          </p>
+
+          <h2 id="six-mistakes">The 6 Mistakes Keeping B2B Sites Out of AI Answers</h2>
+          <ol>
+            <li><strong>Vague “category poetry” instead of plain-English positioning:</strong> Headlines like <em>“Reimagine Growth Velocity”</em> give retrieval models zero signal on who you serve, what you replace, or which problem you solve.</li>
+            <li><strong>Hidden pricing behind “Book a Demo”:</strong> When buyers ask for tools under £200/month or compare UK SaaS costs, answer engines strongly favour vendors publishing transparent GBP pricing and clear allowances.</li>
+            <li><strong>Zero answer-first summaries:</strong> Burying concrete facts deep inside unstructured marketing paragraphs makes extraction unreliable. A sharp 50-word Answer Box beneath every page’s H1 hands AI engines a clean, quotable citation.</li>
+            <li><strong>Missing or mismatched structured schema:</strong> Broken JSON-LD—or <code>FAQPage</code> markup that does not match visible on-page answers character for character—undermines crawler trust and skips rich extraction.</li>
+            <li><strong>Zero honest competitor comparison pages:</strong> Buyers literally prompt AI with <em>“Tool A vs Tool B”</em>. If only your rivals publish structured comparison pages, their framing becomes the default training and retrieval source.</li>
+            <li><strong>Weak third-party corroboration &amp; stale sentiment:</strong> Answer engines cross-check your website against independent reviews, UK trade press, and specialist forums. Without fresh external mentions and healthy sentiment, your self-claims carry half the weight.</li>
+          </ol>
+
+          <h2 id="diagnostic-table">Invisible Brochureware vs. Citation-Ready B2B Site</h2>
+          <div class="matrix-wrap">
+            <table class="vs-table">
+              <thead>
+                <tr>
+                  <th scope="col">Site Signal</th>
+                  <th scope="col">Invisible B2B Brochureware</th>
+                  <th scope="col">Citation-Ready AEO Architecture</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Top-of-Page Summary</th>
+                  <td>Vague tagline + generic stock illustration.</td>
+                  <td>Plain-English H1 + 50-word AEO Answer Box naming buyer, scope &amp; GBP cost.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Pricing Clarity</th>
+                  <td>“Contact Sales for custom enterprise quote.”</td>
+                  <td>Transparent tiers, usage allowances &amp; structured <code>OfferCatalog</code> JSON-LD.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Competitive Context</th>
+                  <td>Ignores rivals completely.</td>
+                  <td>Honest head-to-head comparison hub with clear trade-offs and stack-cost maths.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Crawler Guidance</th>
+                  <td>Stale sitemap; no AI summary file.</td>
+                  <td>Auto-updated <code>sitemap.xml</code>, clean semantic HTML &amp; structured <code>llms.txt</code>.</td>
+                </tr>
+                <tr>
+                  <th scope="row">External Proof</th>
+                  <td>Two-year-old reviews and silent press footprint.</td>
+                  <td>Tracked 0–100 Brand Sentiment + active third-party Citation Hit-List outreach.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="five-step-fix">The 5-Step Commercial Fix You Can Ship This Fortnight</h2>
+          <p>
+            You do not need a six-month website rebuild to start winning AI buyer recommendations. Run this focused five-step repair sprint:
+          </p>
+          <div class="step-cards">
+            <div class="step-card">
+              <p class="step-card__num">STEP 01</p>
+              <h3>Benchmark 15 UK Buyer Prompts</h3>
+              <p>Run real category, switching, and pricing prompts in <strong>Gallop OS™ AI Search Radar</strong> to establish your baseline recommendation share.</p>
+            </div>
+            <div class="step-card">
+              <p class="step-card__num">STEP 02</p>
+              <h3>Add 50-Word Answer Boxes &amp; 1:1 FAQs</h3>
+              <p>Place concise, verifiable answer summaries and character-synced <code>FAQPage</code> JSON-LD on your homepage, pricing page, and core resources.</p>
+            </div>
+            <div class="step-card">
+              <p class="step-card__num">STEP 03</p>
+              <h3>Publish Honest Comparison Pages</h3>
+              <p>Ship structured head-to-head pages covering your top rivals—stating clearly where they fit and where you win on workflow and cost.</p>
+            </div>
+            <div class="step-card">
+              <p class="step-card__num">STEP 04</p>
+              <h3>Deploy <code>/llms.txt</code> &amp; Work Your Citation Hit-List</h3>
+              <p>Publish a clean <code>llms.txt</code> directory and systematically earn mentions on the exact external review sites, publications, and threads AI engines cite.</p>
+            </div>
+          </div>
+          <p>
+            Ready to put this into repeatable fortnightly motion? Follow our full <a href="/playbooks/aeo-ai-search-visibility-playbook/">AEO AI Search Visibility Playbook</a> or watch the <a href="/demos/#demo-05">AI Search Radar &amp; No-BS Brief Demo</a>.
+          </p>
+          </article>
+
+          <aside class="article-sidebar" aria-label="Teardown contents and trial">
+            <div class="sidebar-card">
+              <p class="sidebar-card__title">Inside This Teardown</p>
+              <ul class="sidebar-toc">
+                <li><a href="#the-blindspot">The New B2B Pipeline Blindspot</a></li>
+                <li><a href="#six-mistakes">The 6 Mistakes Keeping B2B Sites Out of AI Answers</a></li>
+                <li><a href="#diagnostic-table">Invisible Brochureware vs. Citation-Ready Site</a></li>
+                <li><a href="#five-step-fix">The 5-Step Commercial Fix You Can Ship This Fortnight</a></li>
+              </ul>
+            </div>
+
+            <div class="sidebar-card sidebar-card--cta">
+              <p class="sidebar-card__title">TURN INSIGHT INTO EXECUTION</p>
+              <h3>Ship sharper ads &amp; AEO inside Gallop OS™</h3>
+              <p>Test multi-angle paid ads, audit ChatGPT &amp; Perplexity citations, render 9:16 Reels, and publish across 6 platforms from £39/mo.</p>
+              <a class="btn btn-primary btn--full btn--sm" href="/contact/" data-primary-cta>Request early access, get 25% off for 12 months</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="pill">TEARDOWN FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Straight commercial answers from our teardown desk.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary><span>Why does ChatGPT recommend smaller competitors over larger established B2B brands?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer">
+              <p>Because AI retrieval models favour clear, structured, verifiable facts over brand prestige alone. A nimble challenger publishing transparent pricing, 50-word answer summaries, honest comparison tables, and fresh customer reviews routinely out-cites a bigger incumbent hiding behind vague brochureware.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Does adding an llms.txt file immediately get my website cited by ChatGPT?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer">
+              <p>An llms.txt file makes your product architecture, pricing, and key URLs effortlessly readable to AI crawlers, but it works best alongside on-page 50-word answer boxes, 1:1 synced FAQPage schema, comparison hubs, and independent third-party citations.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span>How can I check whether ChatGPT, Perplexity, and Google AI Overviews recommend my brand today?</span><span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__answer">
+              <p>Inside Gallop OS™ Momentum (£179/mo) and Unstoppable (£349/mo), AI Search Radar tests live UK buyer prompts across ChatGPT, Perplexity, and Google AI Overviews, tracks your 0–100 Brand Sentiment, and delivers a prioritised Citation Hit-List.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" aria-labelledby="more-teardowns-heading">
+      <div class="container">
+        <div class="hub-category__head">
+          <h2 class="hub-category__title" id="more-teardowns-heading">More Teardowns &amp; 2027 Trends</h2>
+          <a class="subtle-inline-link" href="/teardowns/">View all teardowns →</a>
+        </div>
+        <div class="hub-card-grid">
+          <a class="hub-card" href="/teardowns/2027-marketing-and-ai-search-trends/">
+            <div>
+              <p class="hub-card__kicker hub-card__kicker--pink">TEARDOWN 01 // 2027 MARKET SHIFT</p>
+              <h3 class="hub-card__title">2027 Marketing &amp; AEO Trends: Why Generic AI Content Just Died</h3>
+              <p class="hub-card__desc">Why robotic AI content farms collapsed—and the five commercial systems winning UK pipeline, AI Search shortlists, and paid social in 2027.</p>
+            </div>
+            <div class="hub-card__footer">
+              <span class="hub-card__meta">9 MIN READ</span>
+              <span class="hub-card__cta">Read teardown →</span>
+            </div>
+          </a>
+          <a class="hub-card" href="/teardowns/how-challenger-brands-win-paid-social/">
+            <div>
+              <p class="hub-card__kicker hub-card__kicker--pink">TEARDOWN 02 // AD CREATIVE LAB</p>
+              <h3 class="hub-card__title">How Challenger Brands Win Paid Social: Campaign Teardown Framework</h3>
+              <p class="hub-card__desc">A sharp campaign teardown framework breaking winning ads down by Hook, Angle, Creative Archetype, and what lean UK brands can steal immediately.</p>
+            </div>
+            <div class="hub-card__footer">
+              <span class="hub-card__meta">8 MIN READ</span>
+              <span class="hub-card__cta">Read teardown →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" style="padding-bottom: 88px;">
+      <div class="container">
+        <div class="cta-banner">
+          <span class="pill">STOP DUCT-TAPING YOUR MARKETING TOGETHER</span>
+          <h2>Out-execute bloated incumbents with one Marketing OS.</h2>
+          <p>Your strategy. 10x the output. Zero AI slop. Lock in your isolated UK Brand Workspace from £39/mo.</p>
+          <div class="cta-banner__actions">
+            <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;">
+              <a class="btn btn-primary btn--lg" href="/contact/" data-primary-cta>Request early access, get 25% off for 12 months</a>
+              <a class="btn btn-secondary btn--lg" href="/pricing/">Compare Plans (£39–£349/mo)</a>
+            </div>
+            <p class="hero__microcopy" style="margin-top:0;" data-cta-microcopy data-live-text="Card required • Cancel anytime in 1 click • Includes starter trial allowances across copy, statics &amp; a sample Reel">Launching 4 January • Founders offer: 25% off for your first 12 months • No card needed today</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer (#121419) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="/" aria-label="Gallop OS™ Home">
+            <img class="brand-mark__logo" src="/assets/brand/gallop-os-logo-horizontal.svg" width="189" height="36" alt="Gallop OS™" loading="lazy" decoding="async">
+          </a>
+          <p>
+            The Marketing Operating System for UK startup founders, in-house marketers, and ambitious SMEs. Your strategy. 10x the output. Zero AI slop.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-col__title">Product</p>
+          <ul class="footer-links">
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/pricing/">Pricing</a></li>
+            <li><a href="/pricing/#faq">FAQ</a></li>
+            <li><a href="https://app.gallop-os.com/login">Log In</a></li>
+            <li><a href="/contact/" data-primary-cta>Request early access, get 25% off for 12 months</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col__title">Resources</p>
+          <ul class="footer-links">
+            <li><a href="/compare/">Platform Comparisons</a></li>
+            <li><a href="/playbooks/">Tactical Playbooks</a></li>
+            <li><a href="/teardowns/">Teardowns &amp; 2027 Trends</a></li>
+            <li><a href="/demos/">Product Walkthroughs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col__title">Legal &amp; Docs</p>
+          <ul class="footer-links">
+            <li><a href="/contact/">Contact &amp; Early Access</a></li>
+            <li><a href="/terms/">Terms of Service</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+            <li><button type="button" class="footer-cookie-btn" data-open-cookie-prefs>Cookie Preferences</button></li>
+            <li><a href="/llms.txt">llms.txt</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Gallop OS™. Gallop OS™ is a trademark of Neon Zebra Marketing.</p>
+        <p class="footer-attribution">
+          Built by a marketer with 25 years of commercial &amp; marketing experience. Need hands-on marketing support?
+          <a class="footer-credit" href="https://www.neonzebramarketing.com" target="_blank" rel="noopener noreferrer">Visit Neon Zebra Marketing →</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js?v=5" defer></script>
+</body>
+</html>

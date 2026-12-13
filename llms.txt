@@ -1,10 +1,82 @@
 # Gallop OS™
 
-> Gallop OS™ is launching soon. It is an all-in-one AI Marketing Operating System built for UK startup founders, in-house marketers, and SMEs—uniting a private Brand Vault, anti-slop copy engine, Paid Ad Lab, art-directed Creative & 9:16 Video Studios, AI Search Radar (AEO), and 6-platform auto-publishing inside a 100% isolated Brand Workspace.
+> Gallop OS™ is **The Marketing Operating System** ("Your strategy. 10x the output. Zero AI slop.") built for UK sole traders, startup founders, in-house marketers, SMEs, and agencies. It unites a private Brand Vault, Knowledge Bank, PMM Strategy Suite, GTM War Room, anti-slop copy engine, Paid Ad Variant Lab, art-directed Creative Studio, 9:16 Video Studio, Outlook-proof Email Studio (7-ESP export), AI Search Radar (AEO), Pin-Drop Approvals, and native 6-platform auto-publishing inside a 100% isolated Brand Workspace from £39–£349/mo.
 
-Gallop OS™ is a trademark of Neon Zebra Marketing (https://neonzebramarketing.com).
+Gallop OS™ was created by the founder of Neon Zebra Marketing (https://www.neonzebramarketing.com), bringing 25 years of hands-on commercial and marketing experience across paid acquisition, go-to-market strategy, and sales pipeline growth. Gallop OS™ is a trademark of Neon Zebra Marketing.
 
-## Status
+## Core Pages
 
-- Public SaaS launch: Coming soon.
-- Early access & Done-For-You enquiries: https://neonzebramarketing.com
+- [Product Overview](https://gallop-os.com/): Flagship overview of Gallop OS™, live module preview, commercial comparison, and feature breakdown.
+- [Pricing & FAQ](https://gallop-os.com/pricing/): Transparent UK GBP monthly plans (Pulse, Stride, Momentum, Unstoppable), usage allowances, feature comparison matrix, top-up packs, Founders Launch 25% offer, and buyer FAQs.
+- [Interactive Product Demos](https://gallop-os.com/demos/): Dark-mode Demo Theatre showcasing all 5 core Gallop OS™ module walkthroughs (Strategy & GTM, Copy & Paid Ad Lab, Creative & 9:16 Video, 7-ESP Email & 6-Platform Publishing, and AEO Radar & No-BS Executive Briefs).
+- [Early Access Founders Offer](https://gallop-os.com/contact/): Join the pre-launch waitlist ahead of 4 January for a private invite link and 25% off any Gallop OS™ plan for your first 12 months with zero payment today.
+- [Terms of Service](https://gallop-os.com/terms/): B2B SaaS terms, trial rules, billing, content ownership, and England & Wales governing law.
+- [Privacy Policy](https://gallop-os.com/privacy/): Isolated Brand Workspace guarantees, zero public AI training commitment, and UK GDPR compliance.
+
+## Platform Comparisons (Gallop OS™ vs. The Rest)
+
+- [All 14 Platform Comparisons](https://gallop-os.com/compare/): Side-by-side feature, pricing, and hidden-stack-cost comparisons across 7 marketing categories.
+- [Gallop OS™ vs. Buffer](https://gallop-os.com/compare/gallop-os-vs-buffer/): All-in-one Marketing Operating System vs. per-channel social scheduling queue.
+- [Gallop OS™ vs. Sendible](https://gallop-os.com/compare/gallop-os-vs-sendible/): Upstream campaign production, AEO Radar & multi-brand publishing vs. social-only management.
+- [Gallop OS™ vs. Jasper](https://gallop-os.com/compare/gallop-os-vs-jasper/): Anti-slop British English copy wired into design, 9:16 video, email & publishing vs. standalone AI text seats.
+- [Gallop OS™ vs. Copy.ai](https://gallop-os.com/compare/gallop-os-vs-copy-ai/): Turnkey Marketing Operating System vs. RevOps text-workflow automation.
+- [Gallop OS™ vs. Canva Pro](https://gallop-os.com/compare/gallop-os-vs-canva-pro/): Brand-locked design archetypes, 9:16 video, copy & publishing vs. manual template dragging.
+- [Gallop OS™ vs. AdCreative.ai](https://gallop-os.com/compare/gallop-os-vs-adcreative-ai/): Multi-angle Paid Ad Variant Lab united with organic creative, 9:16 Reels, email & AEO vs. bulk ad banners.
+- [Gallop OS™ vs. CapCut](https://gallop-os.com/compare/gallop-os-vs-capcut/): Fast British-voiced 9:16 Reels wired into copy & publishing vs. manual frame-by-frame timeline editing.
+- [Gallop OS™ vs. Descript](https://gallop-os.com/compare/gallop-os-vs-descript/): Complete 9:16 commercial Video Studio & Marketing OS vs. transcript podcast editing.
+- [Gallop OS™ vs. Semrush](https://gallop-os.com/compare/gallop-os-vs-semrush/): Actionable AI Search Radar (AEO), Citation Hit-Lists & instant execution vs. legacy SEO spreadsheets.
+- [Gallop OS™ vs. Brand24](https://gallop-os.com/compare/gallop-os-vs-brand24/): Live 0–100 Brand Sentiment, AEO Radar & campaign production vs. passive mention alerts.
+- [Gallop OS™ vs. Stripo](https://gallop-os.com/compare/gallop-os-vs-stripo/): Brand Vault Outlook-proof Email Studio (7-ESP export) inside a complete Marketing OS vs. standalone HTML editor.
+- [Gallop OS™ vs. Beefree](https://gallop-os.com/compare/gallop-os-vs-beefree/): AI-grounded Outlook-proof Email Studio & full marketing engine vs. standalone drag-and-drop email designer.
+- [Gallop OS™ vs. Klue](https://gallop-os.com/compare/gallop-os-vs-klue/): PMM Strategy Suite, Competitor Battlecards & live execution from £179/mo vs. five-figure enterprise enablement.
+- [Gallop OS™ vs. Hiring a Marketing Coordinator](https://gallop-os.com/compare/gallop-os-vs-hiring-marketing-coordinator/): Commercial UK cost maths comparing £39–£179/mo software against a £3,400+/mo loaded junior hire and tool stack.
+
+## Tactical Playbooks
+
+- [Tactical Marketing & GTM Playbooks Hub](https://gallop-os.com/playbooks/): Execution-ready frameworks for UK founders, in-house marketers, and lean agencies.
+<!-- GALLOP_AUTO_LLMS:playbooks -->
+- [The 14-Day SaaS GTM Launch Playbook](https://gallop-os.com/playbooks/14-day-saas-gtm-launch-playbook/): Step-by-step 14-day UK SaaS launch sprint covering Brand Vault setup, battlecards, multi-channel cascade, pin-drop QA, and Day-14 pivots.
+- [The AEO Playbook: Winning Buyer Recommendations in AI Search](https://gallop-os.com/playbooks/aeo-ai-search-visibility-playbook/): Commercial blueprint for winning citations in ChatGPT, Perplexity, and Google AI Overviews with 50-word answer boxes, 1:1 FAQ schema, and Citation Hit-Lists.
+- [The Anti-Slop Content Cascade Framework](https://gallop-os.com/playbooks/anti-slop-content-cascade-framework/): How to multiply one verified Knowledge Bank proof point into 20+ brand-locked assets in British English with zero robotic clichés.
+
+## Ad Teardowns & 2027 Trends
+
+- [Ad Campaign Teardowns & 2027 Trends Hub](https://gallop-os.com/teardowns/): Commercial paid-social campaign reviews, 2027 marketing trends, and B2B AEO diagnostics.
+<!-- GALLOP_AUTO_LLMS:teardowns -->
+- [2027 Marketing & AEO Trends: Why Generic AI Content Just Died](https://gallop-os.com/teardowns/2027-marketing-and-ai-search-trends/): Five commercial shifts separating high-growth UK challenger brands from generic AI noise in 2027.
+- [How Challenger Brands Win Paid Social: Campaign Teardown Framework](https://gallop-os.com/teardowns/how-challenger-brands-win-paid-social/): Four-lens campaign teardown framework (Hook, Angle, Creative Archetype & What Lean Brands Can Steal) plus a pre-spend scorecard.
+- [Why Most B2B Websites Are Invisible to ChatGPT (And How to Fix It)](https://gallop-os.com/teardowns/why-most-b2b-websites-are-invisible-to-chatgpt/): Diagnostic teardown of the six structural mistakes hiding B2B sites from AI buyer shortlists—and a 5-step repair sprint.
+
+## Pre-Launch Founders Offer (Ahead of 4 January)
+
+- **Launch Date**: 4 January.
+- **Founders Discount**: 25% off Pulse, Stride, Momentum, or Unstoppable for your first 12 months when you join early access at https://gallop-os.com/contact/ before launch day.
+- **Commitment**: No payment card required today; cancel in 1 click anytime.
+
+## What's Inside Gallop OS™
+
+1. **Private Brand Vault & Strategy Brain**: Exact visual and tone brand lock grounded strictly in your uploaded product docs, paired with Competitor Battlecards and VoC review mining.
+2. **Anti-Slop Copy, GTM Launches & Paid Ad Lab**: Sharp British English copy with built-in cliché control, GTM launch playbooks, SEO/AEO blogs, and multi-angle paid ad split-tests with fatigue alerts.
+3. **Creative Studio & 9:16 Video Studio**: Brand-locked static creatives on an editable canvas alongside British-voiced 9:16 Reels, TikToks, and Shorts produced in minutes.
+4. **AI Search Radar (AEO) & Brand Sentiment**: Tracks buyer recommendations across ChatGPT, Perplexity, and Google AI Overviews with a Citation Hit-List and live 0–100 Brand Sentiment.
+5. **Pin-Drop Approvals, Auto-Publishing & No-BS Briefs**: Visual feedback pins, 6-platform native scheduling, and executive briefs turning Social, GA4, GSC, and AEO into 3 clickable 14-day pivots.
+6. **Email Studio (Outlook-Proof HTML & 7-ESP Export)**: Modular campaigns with A/B subject lines, pre-flight deliverability and Gmail clip QA, and 1-click export to 7 major ESPs.
+
+## Pricing & Founders Offer (GBP)
+
+- **Pulse — For Sole Traders & Side Hustles (£39/mo — £29.25/mo Founders)**: 1 User Seat · 1 Brand Workspace · 15 AI Copy Runs, 15 Static Creatives, 4 9:16 Video Reels, 2 Brand Sentiment Sweeps/mo. Includes Private Brand Vault, Knowledge Bank, Anti-Slop Copy Engine, Creative Studio, 6-Platform Social Scheduler, and Live Analytics. *(Email Studio not included.)*
+- **Stride — For Solo Founders (£89/mo — £66.75/mo Founders)**: 1 User Seat · 1 Brand Workspace · 35 AI Copy Runs, 25 Static Creatives, 8 9:16 Video Reels, 4 Brand Sentiment Sweeps/mo. Everything in Pulse, plus **Email Studio**, Branded Campaign Summary Export (PDF), and Shareable Live Report Links.
+- **Momentum — For Active Brands & Marketing Teams (£179/mo — £134.25/mo Founders — MOST POPULAR)**: 3 Team Seats Included (+£25/mo extra) · 1 Brand Workspace · 90 AI Copy Runs, 65 Static Creatives, 25 9:16 Video Reels, 8 AEO & Brand Sentiment Audits/mo. Everything in Stride, plus Creator -> Approver Role Workflows, Pin-Drop Approvals, PMM Strategy Suite, GTM War Room, Paid Ad Variant Lab (multi-angle paid ad split-test matrices + fatigue alerts), AI Search Radar (AEO), and No-BS Executive Briefs.
+- **Unstoppable — For Agencies & Multi-Brand Scale (£349/mo — £261.75/mo Founders)**: Up to 10 Team Seats (+£20/mo extra, full RBAC) · Up to 3 Brand Workspaces · 200 AI Copy Runs, 150 Static Creatives, 50 9:16 Video Reels, 16 AEO & Brand Sentiment Audits/mo. Everything in Momentum, plus multi-brand workspace switching, priority cloud rendering, custom export presets, and white-label live report links.
+- **Optional Top-Up Packs**: +10 Additional 9:16 Video Reels (£29/mo), +50 Additional Static Creatives (£19/mo), and Extra Team Seats (£25/mo Momentum · £20/mo Unstoppable).
+
+## Security, Data Hosting & Control
+
+- **100% Isolated Brand Workspace**: Enterprise-grade multi-tenant security keeps every Brand Vault, Knowledge Bank, strategy playbook, and creative asset strictly private—encrypted in transit (HTTPS/TLS) and at rest, with signed session authentication, role-based team permissions, and strict file-upload verification.
+- **European Cloud Hosting (Ireland / EU-West)**: Application and workspace data are hosted on secure, SOC 2 and ISO 27001-certified cloud infrastructure in Europe (Ireland / EU-West), delivering low-latency UK/EU performance and full alignment with UK GDPR and European data protection standards.
+- **Zero Public AI Training**: Where third-party AI processing generates copy, visuals, or insights on your instruction, requests run over encrypted commercial APIs with zero public model training.
+- **Zero AI Slop & Human Control**: Built-in quality control enforces sharp British English with zero clichés, and nothing publishes until explicitly approved.
+
+## Senior Marketing Support & Done-For-You Option (Neon Zebra Marketing)
+
+- Built by a senior commercial marketer with 25 years of experience. For Fractional CMO leadership, 5-day diagnostic sprints, funnel audits, HubSpot, paid acquisition, or done-for-you execution, visit Neon Zebra Marketing: https://www.neonzebramarketing.com (pricing: https://www.neonzebramarketing.com/pricing/, contact: https://www.neonzebramarketing.com/contact/)

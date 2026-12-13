@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1440" width="2400" height="1440" role="img" aria-label="Gallop OS™ Email Studio, Pin-Drop Approvals and 6-Platform Auto-Publishing interface preview">
+  <defs>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1493"/>
+      <stop offset="60%" stop-color="#4DA6FF"/>
+      <stop offset="100%" stop-color="#5CE1E6"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="18%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#FF1493" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#16181D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="85%" cy="82%" r="45%">
+      <stop offset="0%" stop-color="#5CE1E6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#16181D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="2400" height="1440" fill="#121419"/>
+  <rect width="2400" height="1440" fill="url(#glowPink)"/>
+  <rect width="2400" height="1440" fill="url(#glowCyan)"/>
+
+  <!-- Window Frame -->
+  <rect x="64" y="56" width="2272" height="1328" rx="28" fill="#16181D" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>
+  <rect x="64" y="56" width="2272" height="6" rx="3" fill="url(#brandGrad)"/>
+
+  <!-- Chrome Header -->
+  <circle cx="116" cy="112" r="10" fill="#FF5F56"/>
+  <circle cx="150" cy="112" r="10" fill="#FFBD2E"/>
+  <circle cx="184" cy="112" r="10" fill="#27C93F"/>
+  <text x="230" y="120" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="700" letter-spacing="2">GALLOP_OS™ // EMAIL STUDIO &amp; 6-PLATFORM AUTO-SCHEDULER</text>
+  <rect x="1840" y="90" width="440" height="44" rx="22" fill="#1F222A" stroke="rgba(92,225,230,0.38)" stroke-width="1.5"/>
+  <circle cx="1876" cy="112" r="8" fill="#22C55E"/>
+  <text x="1902" y="120" fill="#5CE1E6" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="700">DELIVERABILITY QA: PASS</text>
+  <line x1="64" y1="164" x2="2336" y2="164" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+
+  <!-- Left Panel: Email Studio Canvas -->
+  <rect x="108" y="206" width="1290" height="1130" rx="22" fill="#1F222A" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <rect x="148" y="246" width="290" height="38" rx="19" fill="#E6007A"/>
+  <text x="172" y="272" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700" letter-spacing="1.5">EMAIL STUDIO // 7-ESP</text>
+  <text x="148" y="336" fill="#FFFFFF" font-family="Space Grotesk, Inter, sans-serif" font-size="40" font-weight="700">Outlook-Proof Modular Campaign Builder</text>
+  <text x="148" y="378" fill="#94A3B8" font-family="Inter, sans-serif" font-size="24">A/B Subject Lines • Automatic UTM Tagging • Gmail Clip Safe (48 KB / 102 KB limit)</text>
+
+  <!-- Email Preview Shell -->
+  <rect x="148" y="418" width="1210" height="680" rx="18" fill="#111318" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <rect x="188" y="458" width="1130" height="72" rx="12" fill="#1F222A" stroke="rgba(92,225,230,0.3)" stroke-width="1.5"/>
+  <text x="218" y="502" fill="#5CE1E6" font-family="ui-monospace, Menlo, monospace" font-size="21" font-weight="700">SUBJECT A:</text>
+  <text x="372" y="502" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="23" font-weight="600">Stop paying £500/mo for 6 disconnected marketing tools</text>
+
+  <!-- Modular Email Body Preview -->
+  <rect x="188" y="556" width="1130" height="232" rx="14" fill="#1A1E27" stroke="rgba(255,20,147,0.35)" stroke-width="1.5"/>
+  <rect x="188" y="556" width="1130" height="5" rx="2.5" fill="url(#brandGrad)"/>
+  <text x="228" y="622" fill="#FFFFFF" font-family="Space Grotesk, Inter, sans-serif" font-size="34" font-weight="700">Your strategy. 10x the output. Zero AI slop.</text>
+  <text x="228" y="668" fill="#E2E4E9" font-family="Inter, sans-serif" font-size="22">Grounded in your Brand Vault and verified Knowledge Bank documents—ready to</text>
+  <text x="228" y="702" fill="#E2E4E9" font-family="Inter, sans-serif" font-size="22">export in 1 click without broken Outlook columns or clipped footers.</text>
+  <rect x="228" y="726" width="320" height="44" rx="22" fill="url(#brandGrad)"/>
+  <text x="278" y="755" fill="#FFFFFF" font-family="Space Grotesk, Inter, sans-serif" font-size="20" font-weight="700">Explore Gallop OS™ →</text>
+
+  <!-- Pin-Drop Feedback Marker -->
+  <circle cx="1220" cy="614" r="24" fill="#FF1493"/>
+  <text x="1212" y="623" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="22" font-weight="700">1</text>
+  <rect x="868" y="646" width="414" height="114" rx="14" fill="#121419" stroke="#FF1493" stroke-width="2"/>
+  <text x="894" y="684" fill="#FF7AC6" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700">PIN #1 • APPROVER APPROVED</text>
+  <text x="894" y="720" fill="#E2E4E9" font-family="Inter, sans-serif" font-size="20">“Outlook desktop QA passed. Lock</text>
+  <text x="894" y="746" fill="#E2E4E9" font-family="Inter, sans-serif" font-size="20">and export to Klaviyo + HubSpot.”</text>
+
+  <!-- 7-ESP Export Pills -->
+  <text x="188" y="844" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="19" font-weight="700" letter-spacing="1.4">1-CLICK ESP EXPORT TARGETS</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="600">
+    <rect x="188" y="868" width="160" height="48" rx="10" fill="#1F222A" stroke="rgba(92,225,230,0.45)" stroke-width="1.5"/>
+    <text x="224" y="899" fill="#5CE1E6">Klaviyo</text>
+    <rect x="364" y="868" width="180" height="48" rx="10" fill="#1F222A" stroke="rgba(92,225,230,0.45)" stroke-width="1.5"/>
+    <text x="398" y="899" fill="#5CE1E6">Mailchimp</text>
+    <rect x="560" y="868" width="160" height="48" rx="10" fill="#1F222A" stroke="rgba(92,225,230,0.45)" stroke-width="1.5"/>
+    <text x="598" y="899" fill="#5CE1E6">HubSpot</text>
+    <rect x="736" y="868" width="136" height="48" rx="10" fill="#1F222A" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <text x="772" y="899" fill="#E2E4E9">Brevo</text>
+    <rect x="888" y="868" width="236" height="48" rx="10" fill="#1F222A" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <text x="916" y="899" fill="#E2E4E9">ActiveCampaign</text>
+    <rect x="188" y="932" width="270" height="48" rx="10" fill="#1F222A" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+    <text x="218" y="963" fill="#E2E4E9">Campaign Monitor</text>
+    <rect x="474" y="932" width="224" height="48" rx="10" fill="#1F222A" stroke="rgba(255,20,147,0.45)" stroke-width="1.5"/>
+    <text x="506" y="963" fill="#FF85C8">Generic HTML</text>
+  </g>
+
+  <!-- Pre-flight QA strip -->
+  <rect x="148" y="1126" width="1210" height="170" rx="16" fill="#111318" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <text x="188" y="1174" fill="#5CE1E6" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="700">PRE-FLIGHT DELIVERABILITY CHECKLIST</text>
+  <text x="188" y="1220" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="22">✓ Outlook Desktop Layout Verified   ✓ Gmail 102 KB Clip Safe   ✓ Auto-UTM Links Active</text>
+  <text x="188" y="1262" fill="#94A3B8" font-family="Inter, sans-serif" font-size="21">✓ Brand Vault Colours Locked   ✓ British English Anti-Slop QA Passed   ✓ Dark-Mode Safe</text>
+
+  <!-- Right Panel: 6-Platform Auto-Scheduler -->
+  <rect x="1434" y="206" width="858" height="1130" rx="22" fill="#1F222A" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <rect x="1474" y="246" width="320" height="38" rx="19" fill="rgba(92,225,230,0.14)" stroke="rgba(92,225,230,0.4)" stroke-width="1.5"/>
+  <text x="1498" y="272" fill="#5CE1E6" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700" letter-spacing="1.4">6-PLATFORM CALENDAR</text>
+  <text x="1474" y="336" fill="#FFFFFF" font-family="Space Grotesk, Inter, sans-serif" font-size="38" font-weight="700">Approve &amp; Lock Queue</text>
+  <text x="1474" y="378" fill="#94A3B8" font-family="Inter, sans-serif" font-size="23">Human-in-the-loop publishing. Zero auto-slop.</text>
+
+  <!-- Scheduled Platform Rows -->
+  <g font-family="Inter, sans-serif">
+    <rect x="1474" y="418" width="778" height="122" rx="14" fill="#111318" stroke="rgba(92,225,230,0.32)" stroke-width="1.5"/>
+    <text x="1508" y="466" fill="#FFFFFF" font-size="25" font-weight="700">LinkedIn • Founder POV Carousel</text>
+    <text x="1508" y="506" fill="#94A3B8" font-size="20">Tue 08:30 GMT • Editorial Typography Static + Anti-Slop Copy</text>
+    <rect x="2056" y="456" width="166" height="44" rx="22" fill="rgba(34,197,94,0.16)" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="2092" y="485" fill="#4ADE80" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700">LOCKED ✓</text>
+
+    <rect x="1474" y="560" width="778" height="122" rx="14" fill="#111318" stroke="rgba(255,20,147,0.34)" stroke-width="1.5"/>
+    <text x="1508" y="608" fill="#FFFFFF" font-size="25" font-weight="700">Instagram &amp; TikTok • 9:16 Hook Reel</text>
+    <text x="1508" y="648" fill="#94A3B8" font-size="20">Wed 12:15 GMT • British Voiceover + Subtitles</text>
+    <rect x="2056" y="598" width="166" height="44" rx="22" fill="rgba(34,197,94,0.16)" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="2092" y="627" fill="#4ADE80" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700">LOCKED ✓</text>
+
+    <rect x="1474" y="702" width="778" height="122" rx="14" fill="#111318" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+    <text x="1508" y="750" fill="#FFFFFF" font-size="25" font-weight="700">YouTube Shorts • 5-Star Review Reel</text>
+    <text x="1508" y="790" fill="#94A3B8" font-size="20">Thu 16:00 GMT • VoC Proof Snippet + CTA</text>
+    <rect x="2056" y="740" width="166" height="44" rx="22" fill="rgba(34,197,94,0.16)" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="2092" y="769" fill="#4ADE80" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700">LOCKED ✓</text>
+
+    <rect x="1474" y="844" width="778" height="122" rx="14" fill="#111318" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+    <text x="1508" y="892" fill="#FFFFFF" font-size="25" font-weight="700">Facebook • High-Contrast Stat Paid + Organic</text>
+    <text x="1508" y="932" fill="#94A3B8" font-size="20">Fri 09:00 GMT • Multi-Angle Split-Test Variant B</text>
+    <rect x="2056" y="882" width="166" height="44" rx="22" fill="rgba(34,197,94,0.16)" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="2092" y="911" fill="#4ADE80" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700">LOCKED ✓</text>
+
+    <rect x="1474" y="986" width="778" height="122" rx="14" fill="#111318" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+    <text x="1508" y="1034" fill="#FFFFFF" font-size="25" font-weight="700">Google Business Profile • Offer Post</text>
+    <text x="1508" y="1074" fill="#94A3B8" font-size="20">Mon 09:00 GMT • Local UK Search + AEO Proof</text>
+    <rect x="2056" y="1024" width="166" height="44" rx="22" fill="rgba(34,197,94,0.16)" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="2092" y="1053" fill="#4ADE80" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="700">LOCKED ✓</text>
+  </g>
+
+  <!-- Summary Status Bar -->
+  <rect x="1474" y="1146" width="778" height="150" rx="16" fill="rgba(255,20,147,0.1)" stroke="rgba(255,20,147,0.4)" stroke-width="1.5"/>
+  <text x="1510" y="1198" fill="#FF85C8" font-family="ui-monospace, Menlo, monospace" font-size="20" font-weight="700">CREATOR → APPROVER WORKFLOW ACTIVE</text>
+  <text x="1510" y="1244" fill="#FFFFFF" font-family="Space Grotesk, Inter, sans-serif" font-size="30" font-weight="700">6 Platforms Native • 0 Copy-Pasting</text>
+  <text x="1510" y="1276" fill="#E2E4E9" font-family="Inter, sans-serif" font-size="19">LinkedIn • Instagram • Facebook • YouTube • TikTok • GBP</text>
+</svg>

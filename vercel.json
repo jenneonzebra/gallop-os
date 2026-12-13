@@ -3,39 +3,27 @@
   "framework": null,
   "cleanUrls": true,
   "trailingSlash": true,
-  "redirects": [
+  "functions": {
+    "api/publish-blog.mjs": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
     {
-      "source": "/pricing",
-      "destination": "/",
-      "statusCode": 307
-    },
-    {
-      "source": "/pricing/(.*)",
-      "destination": "/",
-      "statusCode": 307
-    },
-    {
-      "source": "/terms",
-      "destination": "/",
-      "statusCode": 307
-    },
-    {
-      "source": "/terms/(.*)",
-      "destination": "/",
-      "statusCode": 307
-    },
-    {
-      "source": "/privacy",
-      "destination": "/",
-      "statusCode": 307
-    },
-    {
-      "source": "/privacy/(.*)",
-      "destination": "/",
-      "statusCode": 307
+      "source": "/api/publish-blog/",
+      "destination": "/api/publish-blog"
     }
   ],
   "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
     {
       "source": "/(.*)",
       "headers": [
@@ -72,6 +60,19 @@
         {
           "key": "Content-Type",
           "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
         },
         {
           "key": "Cache-Control",

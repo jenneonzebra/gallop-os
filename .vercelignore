@@ -1,4 +1,8 @@
 .DS_Store
 .git
+.env
+.env.*
+.env.example
 brand-refs/
 brand-preview/
+WEBSITE-COPY-EXPORT.md
