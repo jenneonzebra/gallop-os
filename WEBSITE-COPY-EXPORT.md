@@ -22,7 +22,7 @@
 - **Product Column:** `Features` · `Pricing` · `FAQ` · `Log In` · Primary CTA
 - **Resources Column:** `Platform Comparisons` (`/compare/`) · `Tactical Playbooks` (`/playbooks/`) · `Teardowns & 2027 Trends` (`/teardowns/`) · `Product Walkthroughs` (`/demos/`)
 - **Legal & Docs Column:** `Contact & Early Access` · `Terms of Service` · `Privacy Policy` · `Cookie Preferences` · `llms.txt`
-- **Bottom Legal Line:** `© 2026 Gallop OS™. Gallop OS™ is a trademark of Neon Zebra Marketing.`
+- **Bottom Legal Line:** `© 2026 Gallop OS™. Gallop OS™ is a trademark of Neon Zebra Marketing Ltd.`
 - **Bottom Attribution:** `Built by a marketer with 25 years of commercial & marketing experience. Need hands-on marketing support? Visit Neon Zebra Marketing →` (`https://www.neonzebramarketing.com`)
 
 ---
@@ -537,7 +537,7 @@ You agree not to use the Service to:
 
 Your Content: You retain full ownership of all brand guidelines, logos, product documents, Knowledge Bank entries, footage, and data you upload to Gallop OS™, as well as the commercial outputs generated specifically for your workspace, subject to these Terms.
 
-Our Platform: All software, interface designs, design archetypes, playbooks, workflows, and brand marks—including the Gallop OS™ name and logo—remain the exclusive intellectual property of Neon Zebra Marketing. Gallop OS™ is a trademark of Neon Zebra Marketing.
+Our Platform: All software, interface designs, design archetypes, playbooks, workflows, and brand marks—including the Gallop OS™ name and logo—remain the exclusive intellectual property of Neon Zebra Marketing. Gallop OS™ is a trademark of Neon Zebra Marketing Ltd.
 
 #### H2: 6. Third-Party Platform Connections
 
@@ -3844,7 +3844,7 @@ Launching 4 January • Founders offer: 25% off for your first 12 months • No 
 
 > Gallop OS™ is **The Marketing Operating System** ("Your strategy. 10x the output. Zero AI slop.") built for UK sole traders, startup founders, in-house marketers, SMEs, and agencies. It unites a private Brand Vault, Knowledge Bank, PMM Strategy Suite, GTM War Room, anti-slop copy engine, Paid Ad Variant Lab, art-directed Creative Studio, 9:16 Video Studio, Outlook-proof Email Studio (7-ESP export), AI Search Radar (AEO), Pin-Drop Approvals, and native 6-platform auto-publishing inside a 100% isolated Brand Workspace from £39–£349/mo.
 
-Gallop OS™ was created by the founder of Neon Zebra Marketing (https://www.neonzebramarketing.com), bringing 25 years of hands-on commercial and marketing experience across paid acquisition, go-to-market strategy, and sales pipeline growth. Gallop OS™ is a trademark of Neon Zebra Marketing.
+Gallop OS™ was created by the founder of Neon Zebra Marketing (https://www.neonzebramarketing.com), bringing 25 years of hands-on commercial and marketing experience across paid acquisition, go-to-market strategy, and sales pipeline growth. Gallop OS™ is a trademark of Neon Zebra Marketing Ltd.
 
 ## Core Pages
 
